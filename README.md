@@ -122,13 +122,17 @@ of the Theme but are there for your buttons and HUD (see the demo scene).
 
 ## Full pack
 
-**[Crisp Pixel on itch.io](https://anipixels.itch.io/crisp-pixel)** has **139 pieces in each of 6 themes** (Oak & Brass, Stone & Ember, Parchment & Ink, Royal Gold,
-Arcane, Classic Blue - different drawings, not recolours) and **157 colour icons** - 991 sprites (3964 PNG files at 1x - 4x), sprite
-sheets, **two pixel fonts**, palette files and a Godot 4 theme per theme at every scale. Those themes cover what this one cannot:
-large, small, secondary, round and arrow buttons, switch and radio art, tabs, scroll bars, dropdown lists, focus and disabled
-fields, all five rarity borders, stamina and experience bars, orbs, toasts and an ornate panel.
+**[Crisp Pixel on itch.io](https://anipixels.itch.io/crisp-pixel)** ($6.99) has **139 pieces in each of 6 pixel-art themes** (Oak & Brass, Stone & Ember, Parchment & Ink, Royal Gold, Arcane, Classic Blue), **157 colour icons** (991 sprites / 3,964 PNG files at 1x–4x), **two pixel fonts**, plus **16 matched 16-bit UI SFX** (`OGG + WAV`), Godot 4 themes + `ui_audio.gd` script, an offline `CATALOG.html` browser, and starter `Unity/CrispUiAudio.cs`.
 
-Or get every Crisp pack in one bundle: [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle).
+Or save with bundles: get 8 UI, icon and font packs in the [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle) ($11.99, normally $49.92) or all 24 Crisp packs in the [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
